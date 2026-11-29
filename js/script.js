@@ -8,8 +8,8 @@
   // Column post index (shared by the article list + site search) ---------
   // date 為預定發布日期；未到期（date > 今天）的文章不會出現在列表、分頁或搜尋結果
   var COLUMN_POSTS = [
-    { date: '2026-09-03', author: 'MIMI', title: '女人40愛自己：為什麼我選擇台積電，而非香奈兒？', url: 'column/tsmc-vs-chanel.html', excerpt: '曾經，我是一個徹頭徹尾的購物狂，每個月的薪水總在物慾中流逝，除了寄放在媽媽那邊的固定存款，我的身邊幾乎沒有任何積蓄。那款經典的香奈兒手錶，我看著它、想著它，足足看了十幾年。' },
-    { date: '2026-09-17', author: 'MIMI', title: '女人40愛自己：從「依賴」到「獨立」，我學會掌握財務自由', url: 'column/financial-independence.html', excerpt: '剛畢業那幾年，我是一個不折不扣的購物狂。當時完全沒有理財概念，只知道每個月乖乖把薪水的三分之一交給媽媽保管。雖然長年累月下來也積攢了一些積蓄，但我對「錢」其實是完全沒有掌控力的。' },
+    { date: '2026-09-03', author: 'MIMI', title: '女人40愛自己：為什麼我選擇台積電，而非香奈兒？', url: 'column/tsmc-vs-chanel.html', excerpt: '曾經，我是一個徹頭徹尾的購物狂，每個月的薪水總在物慾中流逝，我的身邊幾乎沒有任何積蓄。那款經典的香奈兒手錶，我看著它、想著它，足足看了十幾年。' },
+    { date: '2026-09-17', author: 'MIMI', title: '女人40愛自己：從「依賴」到「獨立」，我學會掌握財務自主', url: 'column/financial-independence.html', excerpt: '剛畢業那幾年，我是一個不折不扣的購物狂。當時完全沒有理財概念，只知道每個月乖乖把部分薪水交給媽媽幫忙存起來。雖然長年累月下來也積攢了一些積蓄，但我對「錢」其實是完全沒有掌控力的。' },
     { date: '2026-10-01', author: 'MIMI', title: '女人 40 愛自己——從囤積物質，轉向投資體驗的覺醒', url: 'column/experience-over-things.html', excerpt: '曾經的我，是個典型的「月光族」，在物質的消耗中找尋安全感。直到 40 歲那年，又一次因為衝動購物而嚴重超支，那種熟悉的自責感讓我徹底崩潰。' },
     { date: '2026-10-15', author: 'MIMI', title: '女人40愛自己：Level Up！從「網拍成癮」到「精緻斷捨離」', url: 'column/online-shopping-detox.html', excerpt: '曾經的自己，每天都要追網拍直播，跟著主播說說笑笑，順手打下關鍵字喊「+1」。那曾是我每週兩次的快樂，從久久買一次，演變成每週兩次，最後是一次下單五六件，每個月累積數十件衣服。' },
     { date: '2026-10-29', author: 'MIMI', title: '女人 40 愛自己：捨棄經營十年的 IG：比起被按讚，我更在乎生活的溫度', url: 'column/quit-instagram.html', excerpt: '因為熱愛寫文章與分享，我曾經營部落格長達23年。為了宣傳，也為了經營「自己」，我創立了 IG 與 FB 粉絲團。隨著時間推移，我發現我變了——我開始對數字產生了病態的依賴，極度看重流量、按讚數與留言數。' },
