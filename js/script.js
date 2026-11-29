@@ -13,7 +13,6 @@
     { date: '2026-10-01', author: 'MIMI', title: '女人 40 愛自己——從囤積物質，轉向投資體驗的覺醒', url: 'column/experience-over-things.html', excerpt: '曾經的我，是個典型的「月光族」，在物質的消耗中找尋安全感。直到 40 歲那年，又一次因為衝動購物而嚴重超支，那種熟悉的自責感讓我徹底崩潰。' },
     { date: '2026-10-15', author: 'MIMI', title: '女人40愛自己：Level Up！從「網拍成癮」到「精緻斷捨離」', url: 'column/online-shopping-detox.html', excerpt: '曾經的自己，每天都要追網拍直播，跟著主播說說笑笑，順手打下關鍵字喊「+1」。那曾是我每週最期待的快樂，從久久買一次，演變成每週固定下單兩次，最後甚至一次買五、六件，每個月累積數十件衣服。' },
     { date: '2026-11-12', author: 'MIMI', title: '女人40愛自己：關係，也需要斷捨離', url: 'column/relationship-declutter.html', excerpt: '我們總聽說空間需要斷捨離，卻很少有人告訴我們，原來人際關係也需要清空與轉身。我的個性謹慎內向，對我而言，交朋友向來不是件容易的事。' },
-    { date: '2026-11-26', author: 'MIMI', title: '女人40愛自己：從徬徨無措到與疾病共存', url: 'column/living-with-illness.html', excerpt: '得知生病的那一年，我 19 歲。走出診間時，我又害怕又惶恐，腦子裡全是問號：我怎麼會得到這個病？我會好嗎？' },
     { date: '2026-12-10', author: 'MIMI', title: '女人40愛自己：當我的小寶貝生病了', url: 'column/when-my-child-was-sick.html', excerpt: '我家兒子是個早產兒。一出生就住進保溫箱，在新生兒加護病房與新生兒病房裡待了整整 46 天，連滿月都是在醫院度過的。' },
     { date: '2026-12-24', author: 'MIMI', title: '女人40愛自己：家庭主婦 VS. 自由工作者', url: 'column/homemaker-vs-freelancer.html', excerpt: '婚後的大多數時間，我都是一名家庭主婦。特別是在孩子出生後，我便淡出了傳統意義上的「正式工作」。過去，我曾是一名時尚 KOL，每天在部落格、Instagram 和 Facebook 寫著開箱文、分享穿搭。' }
   ];
