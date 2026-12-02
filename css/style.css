@@ -894,6 +894,7 @@ img { max-width: 100%; display: block; }
   color: var(--color-khaki-deep);
 }
 .app-drop__trigger.is-active svg { transform: rotate(180deg); }
+.app-entry__controls .btn--download + .btn--download { margin-left: 0; }
 .app-entry__controls .btn--download {
   margin-left: auto;
   font-size: 0.85rem;
